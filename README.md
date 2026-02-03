@@ -57,4 +57,5 @@ A **Spring Boot + MongoDB e-commerce application** to manage users, products, ca
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Aashu005/SnapKart
+git clone https://github.com/Aashu005/SnapKart.git
+
